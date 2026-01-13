@@ -1,0 +1,151 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Roboto", sans-serif;
+    outline: none;
+}
+
+body {
+    background-color: #a3fafbcd;
+}
+
+
+
+
+.logo {
+    width: 200px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+main {
+    width: 360px;
+    background: #4993de;
+    border-radius: 20px;
+    margin: 0 auto 40px;
+    padding: 44px 24px 23px;
+
+}
+
+label {
+    color: #000000;
+    font-weight: 400;
+    font-size: 14px;
+}
+
+select,
+input {
+    color: #000000;
+    background: #02afff;
+    border: 1px solid #000000;
+    border-radius: 5px;
+    height: 48px;
+    width: 100%;
+    margin-bottom: 24px;
+    appearance: none;
+    padding-left: 18px;
+    font-weight: 700;
+    font-size: 16px;
+    color: #000000;
+    cursor: pointer;
+}
+
+
+
+
+
+
+button {
+    background: #8ffdffcd;
+    border-radius: 5px;
+    width: 100%;
+    border: none;
+    height: 48px;
+    color: #000000;
+    font-weight: 700;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.8;
+}
+
+button:active {
+    opacity: 0.6;
+}
+
+
+
+section {
+    border: 3px solid #000000;
+    border-radius: 10px;
+    padding: 12px;
+    margin-top: 36px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+section div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.brasil {
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 24px;
+
+}
+
+
+seta {
+    position: absolute;
+    left: 44.53%;
+    right: 46.13%;
+    top: 73.88%;
+    bottom: 19.11%;
+
+    background: #2301ff;
+}
+
+.eUA {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 24px;
+}
+
+
+.bandeira {
+
+    border: 7px solid #85d9e4;
+    padding: 12px;
+    margin-top: 36px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    border-radius: 5px;
+}
+
+.currency {
+    color: #000000;
+    font-size: 14px;
+
+
+}
+
+.currency-value, .currency-value-to-convert {
+    color: #000000;
+    font-weight: 700;
+    font-size: 20px;
+
+}
